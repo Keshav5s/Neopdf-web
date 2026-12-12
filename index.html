@@ -3,8 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Neopdf - Create, merge, split, compress and edit PDFs</title>
-<meta name="description" content="Eight PDF tools. Create, merge, split, compress and more advanced edit options for PDF customisation. Chain tools without re-uploading.">
+<title>Neopdf - Online PDF Tools: Merge, Split, Compress, Edit and Create</title>
+<meta name="description" content="Neopdf has eight PDF tools: create, merge, split, compress, image to PDF, page editing, password protection and smart redaction. Chain tools without re-uploading.">
+<link rel="canonical" href="https://neopdf.vercel.app/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#e10600">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Neopdf">
+<meta property="og:title" content="Neopdf - Online PDF Tools">
+<meta property="og:description" content="Create, merge, split, compress and edit PDFs. Chain tools without re-uploading.">
+<meta property="og:url" content="https://neopdf.vercel.app/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Neopdf","url":"https://neopdf.vercel.app/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","description":"Online PDF toolkit to create, merge, split and compress PDFs, convert images to PDF, edit pages, protect or unlock files and redact sensitive text.","featureList":["Create PDF from text or HTML","Merge PDFs with bookmarks","Split PDF by page ranges","Compress PDF","Image to PDF","Reorder, rotate and delete pages, add watermark and page numbers","Password protect and unlock PDF","Smart redaction of emails, phone numbers, Aadhaar, PAN and card numbers"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Neopdf?","acceptedAnswer":{"@type":"Answer","text":"Neopdf is an online PDF toolkit with eight tools: Create, Merge, Split, Compress, Image to PDF, Edit Studio, Protect / Unlock and Smart Redact."}},
+{"@type":"Question","name":"Does Neopdf store my files?","acceptedAnswer":{"@type":"Answer","text":"No. Files are processed in memory and are not saved on the server. Only anonymous job counts and file sizes are recorded."}},
+{"@type":"Question","name":"Can I use one tool's result in another tool?","acceptedAnswer":{"@type":"Answer","text":"Yes. After any tool finishes, you can send the result straight into another tool without downloading and uploading it again."}},
+{"@type":"Question","name":"What can Smart Redact hide?","acceptedAnswer":{"@type":"Answer","text":"It can hide email addresses, phone numbers, Aadhaar numbers, PAN numbers, card numbers and any extra words you enter. It works on text PDFs, not scanned pages."}}
+]}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23e10600'/%3E%3Cpath d='M18 48V16h10l12 20V16h6v32H36L24 28v20z' fill='%23fff'/%3E%3C/svg%3E">
 <style>
 :root{--red:#e10600;--ink:#0a0a0a;--mut:#5f5f5f;--soft:#f5f5f5}
@@ -52,6 +72,14 @@ h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-height:1.1;margin:0
 .facts h3{margin:0 0 6px;font-size:20px;border-top:4px solid var(--red);padding-top:12px}
 .facts p{margin:0;color:var(--mut)}
 
+.faq{max-width:760px}
+details{border-top:2px solid var(--ink);padding:16px 0}
+details:last-child{border-bottom:2px solid var(--ink)}
+summary{font-weight:700;font-size:19px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--red);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:10px 0 0;color:var(--mut)}
 .cta{background:var(--ink);color:#fff;text-align:left}
 .cta h2{max-width:16ch;margin-bottom:24px}
 footer{padding:22px 0;color:var(--mut);font-size:14px}
@@ -111,13 +139,20 @@ footer{padding:22px 0;color:var(--mut);font-size:14px}
  </div>
 </div></section>
 
+<section><div class="wrap faq">
+ <h2>Questions and answers</h2>
+ <details><summary>What is Neopdf?</summary><p>Neopdf is an online PDF toolkit with eight tools: Create, Merge, Split, Compress, Image to PDF, Edit Studio, Protect / Unlock and Smart Redact.</p></details>
+ <details><summary>Does Neopdf store my files?</summary><p>No. Files are processed in memory and are not saved on the server. Only anonymous job counts and file sizes are recorded.</p></details>
+ <details><summary>Can I use one tool's result in another tool?</summary><p>Yes. After any tool finishes, you can send the result straight into another tool without downloading and uploading it again.</p></details>
+ <details><summary>What can Smart Redact hide?</summary><p>It can hide email addresses, phone numbers, Aadhaar numbers, PAN numbers, card numbers and any extra words you enter. It works on text PDFs, not scanned pages.</p></details>
+</div></section>
+
 <section class="cta"><div class="wrap">
  <h2>Open Neopdf and try it</h2>
  <a class="btn inv" href="https://neopdf-7vgc.onrender.com/" target="_blank" rel="noopener">Open Neopdf</a>
 </div></section>
 </main>
 
-<footer><div class="wrap">Neopdf 1.0</div></footer>
+<footer><div class="wrap">Neopdf</div></footer>
 </body>
-  </html>
-  
+</html>
